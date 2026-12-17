@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brennen: websites, Geometry Dash mods and UX projects</title>
+<meta name="description" content="Portfolio of Brennen (creo), a web and game development student at Purdue.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav class="nav" aria-label="Main">
+<a href="index.html" aria-current="page">Brennen</a>
+<a href="index.html#about">About</a>
+<a href="index.html#zcreo">zcreo.dev</a>
+<a href="index.html#mods">Mods</a>
+<a href="index.html#school">UX projects</a>
+</nav>
+<div class="hero">
+<div class="hero-text">
+<h1>I’m Brennen. I make websites and Geometry Dash mods.</h1>
+<p>I study web and game development at Purdue. This is the stuff I’ve built on my own, plus three group projects from my UX class.</p>
+<p>The guy on this page went to Walmart for eggs. <a href="grocery.html">Here’s how that went.</a></p>
+</div>
+<img class="hero-man" src="img/egg-man.png" alt="Hand-drawn older man with round glasses, holding two cartons of eggs and leaning on a green walker" width="440" height="706">
+</div>
+</header>
+<main id="main">
+<section id="about">
+<h2>About me</h2>
+<div class="about">
+<p>I got into coding in early high school and found web development the most interesting because i was able to make things that were accessible on any device at any time with minimal effort for compatibility. My most played game, a game I’ve been playing since I was about 7 years old, is Geometry Dash. That led me to making my personal site themed around my progression in that game, but I also quite enjoy reading and watching different types of media so I want to make a website soon where I can track everything I’ve seen or read, write reviews, rate them, etc.</p>
+</div>
+</section>
+
+<section id="zcreo">
+<a class="site-link" href="https://zcreo.dev">zcreo.dev</a>
+<div class="two-col">
+<p>My personal Geometry Dash tracker. The site has my top 25 hardest completions, separate lists for rated and unrated levels, a hall of fame, and a staff portal with a secure password system.</p>
+<p>Additionally, the site uses node.js, meaning it is dynamic. Any changes made within the staff portal update live without needing to restart the server.</p>
+</div>
+</section>
+
+<section id="mods">
+<h2>Geometry Dash mods</h2>
+<p class="lead">Three of these are mine, and the last one I helped a friend make. The controls are small web versions that show what each mod does.</p>
+
+<div class="mod">
+<div class="mod-text">
+<h3>Autodeafen</h3>
+<p>Presses a hotkey for you once you reach a certain percent in a level. Set it to your Discord deafen key and nobody can talk over the end of your run.</p>
+</div>
+<div class="demo">
+<div class="run" aria-hidden="true"><div class="run-fill" id="run-fill"></div><div class="run-mark" id="run-mark"></div></div>
+<div class="run-controls">
+<label><span id="run-label">Deafen at 60%</span><input type="range" id="run-percent" min="10" max="95" step="5" value="60"></label>
+<button type="button" id="run-start">Start an attempt</button>
+</div>
+<p class="status" id="run-status" role="status">Pick a percent, then start an attempt.</p>
+</div>
+</div>
+
+<div class="mod">
+<div class="mod-text">
+<h3>Color Unlock</h3>
+<p>Opens every player color right away. Icons stay locked, so you still have to earn those.</p>
+</div>
+<div class="demo">
+<div class="shots" id="shots">
+<img id="shot-off" src="img/colors-locked.webp" alt="The Geometry Dash color menu with padlocks on many of the colors" width="1300" height="879" loading="lazy">
+<img id="shot-on" hidden src="img/colors-unlocked.webp" alt="The same color menu with every padlock gone" width="1300" height="879">
+</div>
+<button type="button" id="unlock" aria-pressed="false">Color Unlock</button>
+<p class="status" id="unlock-status" role="status"></p>
+</div>
+</div>
+
+<div class="mod">
+<div class="mod-text">
+<h3>Music Bypass</h3>
+<p>Practice mode normally swaps the level’s song for the practice music. This keeps the real song playing, so you can practice to the music you’ll hear in an actual attempt.</p>
+</div>
+<div class="demo">
+<div class="toggles">
+<button type="button" id="practice" aria-pressed="true">Practice mode</button>
+<button type="button" id="bypass" aria-pressed="false">Music Bypass</button>
+<button type="button" id="play">Play</button>
+</div>
+<p class="status" id="track" role="status"></p>
+<label class="volume"><span>Volume</span><input type="range" id="volume" min="0" max="100" value="30"></label>
+<p class="songs">Club Step by dj-Nate and Stay Inside Me, the game’s practice music.</p>
+<audio id="song-level" src="audio/clubstep.mp3" preload="none" loop></audio>
+<audio id="song-practice" src="audio/practice.mp3" preload="none" loop></audio>
+</div>
+</div>
+
+<div class="mod-wide">
+<h3>Death Tracker</h3>
+<p>I worked on this with my friend ElohmroW, helping him while he made the original mod. It tracks the percent you die at in each level. abb2k has since taken over, and I haven’t contributed since then, but some of my original code is still in it. You can get it <a href="https://geode-sdk.org/mods/elohmrow.death_tracker">on the Geode site</a>.</p>
+</div>
+</section>
+
+<section id="school">
+<h2>UX projects from class</h2>
+<p class="lead">These are from CGT 172 in fall 2026. All three turned out to be about people who can’t find where they’re going. The most recent one is first.</p>
+
+<div class="split split-game">
+<div class="work" style="margin:0">
+<h3><a href="fortnite.html">Finding your game mode in Fortnite</a></h3>
+<p>Come back after a few months and the mode you used to play is buried in hundreds of others. I built a prototype of a simpler menu, then changed it twice after people tried it.</p>
+</div>
+<img src="img/fn-hubs.webp" alt="Our prototype menu with two large choices, Epic Games and Creative" width="1610" height="860" loading="lazy">
+</div>
+
+<div class="split split-bike">
+<svg viewBox="0 0 240 420" role="img" aria-label="Yellow sign reading bike lane merges, above a white sign reading yield to pedestrians">
+  <rect x="110" y="0" width="20" height="420" fill="#a5753f"/>
+  <rect x="4" y="24" width="232" height="168" rx="10" fill="#ffc72c" stroke="#000" stroke-width="5"/>
+  <g font-family="Overpass, Trebuchet MS, sans-serif" font-weight="800" text-anchor="middle">
+    <text x="120" y="80" font-size="46">BIKE</text>
+    <text x="120" y="126" font-size="46">LANE</text>
+    <text x="120" y="172" font-size="46">MERGES</text>
+  </g>
+  <rect x="4" y="204" width="232" height="168" rx="10" fill="#fff" stroke="#000" stroke-width="5"/>
+  <path d="M64 222h112l-56 84z" fill="#fff" stroke="#d9301a" stroke-width="13" stroke-linejoin="round"/>
+  <g font-family="Overpass, Trebuchet MS, sans-serif" font-weight="800" text-anchor="middle">
+    <text x="120" y="336" font-size="22">YIELD TO</text>
+    <text x="120" y="360" font-size="22">PEDESTRIANS</text>
+  </g>
+</svg>
+<div class="work" style="margin:0">
+<h3><a href="bikes.html">The bike lane that just stops</a></h3>
+<p>Next to the Physics building, the bike lane ends with no warning and drops cyclists into a crowd walking to class. We mocked up a sign and two places to put it.</p>
+</div>
+</div>
+
+<div class="work work-last">
+<div class="strip">
+<img src="img/eggs-03.webp" alt="The man reads his shopping list: 18 count eggs" width="640" height="640" loading="lazy">
+<img src="img/eggs-04.webp" alt="He stands at the milk shelf, where the eggs used to be" width="640" height="640" loading="lazy">
+<img src="img/eggs-08.webp" alt="An empty shelf labeled gone" width="640" height="640" loading="lazy">
+<img src="img/eggs-11.webp" alt="He leaves through the exit, upset" width="640" height="640" loading="lazy">
+</div>
+<h3><a href="grocery.html">Walmart keeps moving the eggs</a></h3>
+<p>We interviewed older shoppers at the West Lafayette Walmart and designed store maps that show the current layout and what’s out of stock.</p>
+</div>
+</section>
+</main>
+<footer class="bottom">
+<p><a href="https://zcreo.dev">zcreo.dev</a></p>
+</footer>
+<script src="mods.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The bike lane that just stops, by Brennen</title>
+<meta name="description" content="UX class project about a Purdue bike lane that ends without warning.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav class="nav" aria-label="Main">
+<a href="index.html">Brennen</a>
+<a href="index.html#about">About</a>
+<a href="index.html#zcreo">zcreo.dev</a>
+<a href="index.html#mods">Mods</a>
+<a href="index.html#school">UX projects</a>
+</nav>
+<div class="project-top">
+<h1>The bike lane that just stops</h1>
+<p>On Northwestern Ave, next to Purdue’s Physics building, cyclists run out of lane right where the sidewalk is most crowded.</p>
+<p class="credit">Group project with Elias, Anderson and Caleb. The final slides got lost, so this page is put together from our working board.</p>
+</div>
+</header>
+<main id="main">
+<article>
+<h2>What goes wrong</h2>
+<p>The lane ends unannounced and squeezes into a small walkway in front of a bus stop. To reach the other end of the path, cyclists have to ride through everyone on foot.</p>
+<figure class="diagram">
+<svg viewBox="0 0 640 220" role="img" aria-label="Diagram: a bike lane ends, cyclists and pedestrians share a narrow walkway by a bus stop, then the bike path continues">
+<path d="M0 50H170C195 50 200 85 225 85H415C440 85 445 50 470 50H640V175H470C445 175 440 145 415 145H225C200 145 195 175 170 175H0z" fill="#d3d3d3"/>
+<path d="M0 80H170M470 80H640" stroke="#0a48c4" stroke-width="42"/>
+<path d="M170 80C200 80 200 115 230 115H410C440 115 440 80 470 80" fill="none" stroke="#d9301a" stroke-width="6" stroke-dasharray="14 10"/>
+<rect x="262" y="22" width="116" height="40" fill="#ffc72c" stroke="#000" stroke-width="3"/>
+<g font-family="Overpass, Trebuchet MS, sans-serif" font-size="24" font-weight="650">
+<text x="16" y="88" fill="#fff">Bike lane</text>
+<text x="624" y="88" fill="#fff" text-anchor="end">Bike path</text>
+<text x="16" y="145">Sidewalk</text>
+<text x="320" y="51" text-anchor="middle">Bus stop</text>
+<text x="320" y="200" text-anchor="middle">Everyone shares this part</text>
+</g>
+</svg>
+<figcaption>Simplified and not to scale.</figcaption>
+</figure>
+<p>It’s worst between classes. Some people have ten minutes to cross campus and are rushing and others are distracted and on their phones. It’s dangerous and should be properly marked.</p>
+<blockquote>“It’s like dodgeball that people didn’t sign up for.”<footer>Anderson, in our problem statement</footer></blockquote>
+
+<h2>Sketching a warning</h2>
+<p>Nobody is trying to get in anybody’s way. The path just never tells you it’s about to change, so our ideas were all about giving cyclists notice before the lane runs out.</p>
+<div class="photos">
+<figure><img src="img/bike-sketch-1.webp" alt="Sketch of a diamond warning sign with an arrow above it at the split in the path" width="310" height="516" loading="lazy"><figcaption>A warning sign with an arrow at the split.</figcaption></figure>
+<figure><img src="img/bike-sketch-2.webp" alt="Sketch of the path with yellow markings where the lane meets the walkway" width="310" height="516" loading="lazy"><figcaption>Yellow markings where the lane meets the walkway.</figcaption></figure>
+<figure><img src="img/bike-sketch-3.webp" alt="Sketch of the sign placed ahead of where the paths join" width="310" height="524" loading="lazy"><figcaption>The one we picked, with the sign ahead of the merge.</figcaption></figure>
+</div>
+
+<h2>The sign</h2>
+<p>It does two jobs. The top half says the lane is merging, and the bottom half says who has the right of way.</p>
+<div class="photos">
+<figure><img src="img/spot-before.webp" alt="The path today, with no bike lane sign" width="129" height="171" loading="lazy"><figcaption>The spot today.</figcaption></figure>
+<figure><img src="img/sign-first.webp" alt="The same path with a mocked-up bike lane merges and yield to pedestrians sign" width="205" height="273" loading="lazy"><figcaption>First location. Mockup made with ChatGPT.</figcaption></figure>
+<figure class="second"><img src="img/sign-second.webp" alt="The mocked-up sign further along, beside a tree on a curve in the path" width="154" height="205" loading="lazy"><figcaption>Second location, as a follow-up warning.</figcaption></figure>
+</div>
+<p>The plan from there was to test both locations and decide between them.</p>
+<p class="next"><a href="grocery.html">Next: Walmart keeps moving the eggs</a></p>
+</article>
+</main>
+<footer class="bottom">
+<p><a href="https://zcreo.dev">zcreo.dev</a></p>
+</footer>
+</body>
+</html>

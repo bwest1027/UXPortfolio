@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding your game mode in Fortnite, by Brennen</title>
+<meta name="description" content="UX class project redesigning the Fortnite game menu for returning players.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<nav class="nav" aria-label="Main">
+<a href="index.html">Brennen</a>
+<a href="index.html#about">About</a>
+<a href="index.html#zcreo">zcreo.dev</a>
+<a href="index.html#mods">Mods</a>
+<a href="index.html#school">UX projects</a>
+</nav>
+<div class="project-top">
+<h1>Finding your game mode in Fortnite</h1>
+<p>You haven’t played in months. You want the mode you used to play. The menu has hundreds of them, and you’re on a controller.</p>
+<p class="credit">My last project for CGT 172, fall 2026, with Zaiden, Zander and David. I built the prototype and changed it after each round of feedback.</p>
+<p class="credit"><a href="slides/fortnite-menu.pdf">See the slides (PDF)</a> or <a href="https://www.youtube.com/watch?v=oIhp2VjSq-w">watch the storyboard video</a></p>
+</div>
+</header>
+<main id="main">
+<article>
+<figure><img class="screen" src="img/fn-original.webp" alt="The real Fortnite menu, with rows of small game thumbnails" width="1600" height="945"><figcaption>The menu in the actual game. It keeps going.</figcaption></figure>
+
+<h2>Who gets stuck</h2>
+<p>We designed for a returning player who wants to revisit an old game. All they want is to get back into one mode they already like, and the only shortcut is a search box that’s slow to type into with a controller. Otherwise they’re stuck with a horrible UI.</p>
+<p>We picked this because it was relevant to us at the time the project was assigned. The other problems we looked at were out of our scope.</p>
+
+<h2>Checking it wasn’t just us</h2>
+<p>Four students disliking a menu doesn’t prove much, so we looked for evidence outside our group.</p>
+<div class="evidence">
+<img src="img/fn-poll.webp" alt="Poll results: three votes for 1, two votes for 2, none for 3, 4 or 5" width="800" height="780" loading="lazy">
+<div>
+<h3>We asked</h3>
+<p>Five people rated how easy it is to find a specific mode, from 1 to 5. Nobody went higher than 2. It’s a tiny poll, so it’s only one piece of the picture.</p>
+<h3>We read</h3>
+<p>Players on Reddit had the same complaints. One missed booting up the game and spawning straight into the lobby.</p>
+<h3>We watched</h3>
+<p>Someone tried to find Save the World because a friend wanted to play it. They checked the top row, kept scrolling, and after a few minutes gave up and said they’d play something else.</p>
+</div>
+</div>
+<p>We also storyboarded what a returning player thinks between opening the game and getting stuck.</p>
+<ol class="mood">
+<li><strong>Opens Fortnite</strong><q>I can’t wait to play Fortnite!</q></li>
+<li><strong>Reaches the lobby</strong><q>Woah, the game looks different!</q></li>
+<li><strong>Scrolls to the menu</strong><q>This menu is so crowded compared to last time I played.</q></li>
+<li><strong>Scans every row</strong><q>Where is this gamemode?</q></li>
+</ol>
+
+<h2>From problems to ideas</h2>
+<p>We checked the menu against Nielsen’s usability heuristics, which are common rules for spotting design problems. Three stood out, and we came up with ideas for each one.</p>
+<div class="table">
+<table>
+<thead><tr><th scope="col">What’s wrong</th><th scope="col">Ideas on our board</th></tr></thead>
+<tbody>
+<tr><td><strong>Too busy.</strong> Too many unrelated options show up at once. (#8, minimalist design)</td><td>Show fewer options. Use two big buttons, or equal-sized tabs for the main types of game.</td></tr>
+<tr><td><strong>No fast route.</strong> Search is the only shortcut, and it’s hard to use on a controller. (#7, flexibility and efficiency)</td><td>Let players add shortcuts. Let them favorite the games they like.</td></tr>
+<tr><td><strong>Everything looks alike.</strong> Lots of similar games with no clear difference. (#4, consistency and standards)</td><td>Sort games into better groups, put verified games first, and improve search.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>First version: two doors</h2>
+<p>I replaced the wall of thumbnails with one choice: modes made by Epic, or maps made by players. Picking Epic Games leads to three tabs, so Battle Royale is never more than a couple of presses away. I also raised the Recently Played limit to 25, so older games would stick around longer.</p>
+<div class="halves">
+<figure><img src="img/fn-hubs.webp" alt="Prototype with two large choices, Epic Games and Creative" width="1610" height="860" loading="lazy"><figcaption>The first choice.</figcaption></figure>
+<figure><img src="img/fn-epic.webp" alt="Prototype page with Battle Royale, Festival and Others tabs above Solo, Duos, Squads and No Build" width="1610" height="860" loading="lazy"><figcaption>Inside Epic Games.</figcaption></figure>
+</div>
+<figure><img class="screen" src="img/fn-v1.webp" alt="First prototype of the Creative page with seven small tiles per row" width="1610" height="860" loading="lazy"><figcaption>Inside Creative. People said the buttons were too small, and Recently Played still felt limited.</figcaption></figure>
+
+<h2>Second version: bigger buttons</h2>
+<p>I made the tiles much larger. We also polled people about Recently Played and raised the limit again, from 25 to 50.</p>
+<figure><img class="screen" src="img/fn-v2.webp" alt="Second prototype with three large tiles per row" width="1146" height="762" loading="lazy"></figure>
+
+<h2>We were fixing the wrong thing</h2>
+<p>We had assumed Recently Played just needed to be longer. It didn’t. Every game you open takes a spot, so the list slowly pushes out the exact game a returning player is looking for. A longer list only delays that, and it can’t be endless.</p>
+<p>So the question changed. We stopped asking how much the game should remember and asked how a player could hold on to the games they care about. You can try the difference here.</p>
+<div class="compare" id="compare">
+<h3>Recently Played</h3>
+<ul id="recent" class="tiles"></ul>
+<h3>Favorites</h3>
+<ul id="saved" class="tiles"></ul>
+<div class="toggles">
+<button type="button" id="play-map">Play another map</button>
+<button type="button" id="reset-maps">Start over</button>
+</div>
+<p class="status" id="compare-status" role="status"></p>
+<p class="songs">Both lists are cut down to six spots here. The prototype has 50.</p>
+</div>
+
+<h2>Final version: favorites</h2>
+<p>The answer was already on our board, on the sticky note about favoriting games. There’s still a limit of 50, but playing a map doesn’t use up a spot. Only the ones you pick go in. I added a button to every tile for saving it, and a star that shows which ones you’ve already saved.</p>
+<div class="pair">
+<figure><img src="img/fn-favorites.webp" alt="Favorite Maps section showing 9 of 50 maps saved" width="1600" height="435" loading="lazy"></figure>
+<figure><img src="img/fn-add.webp" alt="Add to Favorites menu open on a game tile" width="690" height="435" loading="lazy"></figure>
+</div>
+
+<h2>Did it work?</h2>
+<p>We had people search for maps and try out the layout in both the prototype and the current game. We surveyed both returning players and current ones.</p>
+<div class="table">
+<table>
+<thead><tr><th scope="col">Version</th><th scope="col">What we learned</th><th scope="col">What I changed</th></tr></thead>
+<tbody>
+<tr><td>First</td><td>Buttons were too small. Recently Played was still very limited.</td><td>Larger tiles, and a limit of 50.</td></tr>
+<tr><td>Second</td><td>Any limit still pushes old games out.</td><td>Favorites, with a save button and star on each tile.</td></tr>
+<tr><td>Final</td><td>It did much better in testing than the other two.</td><td>This is where we stopped.</td></tr>
+</tbody>
+</table>
+</div>
+<p>That’s feedback on a prototype, so I’d call it a good sign and not proof. The biggest improvement came from dropping our own assumption. Making that list longer was never going to solve it.</p>
+<p class="next"><a href="bikes.html">Next: the bike lane that just stops</a></p>
+</article>
+</main>
+<footer class="bottom">
+<p><a href="https://zcreo.dev">zcreo.dev</a></p>
+</footer>
+<script src="favorites.js"></script>
+</body>
+</html>
